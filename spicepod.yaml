@@ -17,10 +17,10 @@ datasets:
     acceleration:
       enabled: true
 
-  - from: s3://spiceai-demo-datasets/cleaned_sales_data.parquet
+  - from: s3://spice-datasets-gjezag77s0hu/fts_test1/cleaned_sales_data.parquet
     name: s3_source
 
-  - from: s3://spiceai-demo-datasets/cleaned_sales_data.parquet
+  - from: s3://spice-datasets-gjezag77s0hu/fts_test1/cleaned_sales_data.parquet
     name: s3_source_accelerated
     acceleration:
       enabled: true
